@@ -126,7 +126,7 @@ Four rules the implementation enforces:
 
 - `crawl: true` — breadth-first crawl from `url`, scoped by `pathPrefix`
 - `app: true` — interaction-driven scan via `scan-finders.mjs` (form-gated/SPA finders that can't be link-crawled)
-- `pages: [url, …]` — scan exactly these URLs, no crawl (used for curated cross-site sets)
+- `pages: [url, …]` — scan exactly these URLs, no crawl (used for curated cross-site sets, and for NYC 311, whose help articles are all `/article/?kanumber=…` URLs that the crawler skips because they carry a query string; its list is the portal's hub pages plus 92 articles spaced evenly by article number)
 - `retired: true` — stop scanning this site, and hide it from the dashboard
 
 ### Retiring a site

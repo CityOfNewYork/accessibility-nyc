@@ -1283,74 +1283,6 @@
     ]
   },
   {
-    "date": "2026-06-11T19:26:50.647Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "aria-progressbar-name",
-        "impact": "serious",
-        "count": 1
-      },
-      {
-        "id": "aria-prohibited-attr",
-        "impact": "serious",
-        "count": 6
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 2
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "count": 12
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
     "date": "2026-06-12T11:22:00.574Z",
     "site": "NYC.gov",
     "pages": 22,
@@ -1651,59 +1583,6 @@
     ]
   },
   {
-    "date": "2026-06-12T11:22:00.574Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 26
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
     "date": "2026-06-12T11:24:07.006Z",
     "site": "Aging Service Finder",
     "pages": 2,
@@ -1880,64 +1759,6 @@
         "id": "html-has-lang",
         "impact": "serious",
         "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-06-12T20:56:42.295Z",
-    "site": "NYC 311",
-    "pages": 7,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "aria-progressbar-name",
-        "impact": "serious",
-        "count": 1
-      },
-      {
-        "id": "aria-prohibited-attr",
-        "impact": "serious",
-        "count": 6
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 2
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "count": 12
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 3
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 1
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
       }
     ]
   },
@@ -2421,59 +2242,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-06-19T11:34:54.521Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 26
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -3077,59 +2845,6 @@
   },
   {
     "date": "2026-06-26T11:17:32.297Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 26
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-06-26T11:17:32.297Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -3675,59 +3390,6 @@
   },
   {
     "date": "2026-07-03T11:07:51.821Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 26
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-07-03T11:07:51.821Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -4263,59 +3925,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-07-10T11:16:05.667Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 26
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -4954,63 +4563,6 @@
   },
   {
     "date": "2026-07-17T11:26:23.801Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-07-17T11:26:23.801Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -5612,63 +5164,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-07-24T11:19:22.499Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -6316,63 +5811,6 @@
   },
   {
     "date": "2026-07-31T11:30:18.725Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-07-31T11:30:18.725Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -7000,63 +6438,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-08-07T10:57:37.211Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -7694,18 +7075,6 @@
   },
   {
     "date": "2026-08-14T11:05:12.713Z",
-    "site": "NYC 311",
-    "pages": 0,
-    "crawlComplete": false,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "error": "Navigation timeout of 60000 ms exceeded",
-    "rules": null
-  },
-  {
-    "date": "2026-08-14T11:05:12.713Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -8305,67 +7674,6 @@
   },
   {
     "date": "2026-08-21T11:55:19.412Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-08-21T11:55:19.412Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -8943,67 +8251,6 @@
   },
   {
     "date": "2026-08-28T15:25:46.634Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-08-28T15:25:46.634Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -9575,67 +8822,6 @@
   },
   {
     "date": "2026-09-04T11:51:05.734Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-09-04T11:51:05.734Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -10055,67 +9241,6 @@
   },
   {
     "date": "2026-09-11T11:53:15.413Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-09-11T11:53:15.413Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -10523,67 +9648,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-09-18T11:53:37.414Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -11002,67 +10066,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-09-25T11:52:43.597Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -11489,67 +10492,6 @@
       },
       {
         "id": "meta-refresh",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-10-02T11:57:22.936Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
         "impact": "critical",
         "count": 1
       }
@@ -11990,67 +10932,6 @@
   },
   {
     "date": "2026-10-09T12:03:25.434Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-10-09T12:03:25.434Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -12468,67 +11349,6 @@
       },
       {
         "id": "meta-refresh",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-10-16T11:39:35.991Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
         "impact": "critical",
         "count": 1
       }
@@ -12970,67 +11790,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-10-23T11:45:06.980Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -13490,67 +12249,6 @@
   },
   {
     "date": "2026-10-30T11:52:40.824Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30T11:52:40.824Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -13993,67 +12691,6 @@
       },
       {
         "id": "meta-refresh",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06T11:49:37.158Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
         "impact": "critical",
         "count": 1
       }
@@ -14516,67 +13153,6 @@
   },
   {
     "date": "2026-11-13T11:42:35.155Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-11-13T11:42:35.155Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -15031,72 +13607,6 @@
         "id": "frame-title",
         "impact": "serious",
         "count": 5
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20T11:47:53.359Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
       }
     ]
   },
@@ -15562,72 +14072,6 @@
   },
   {
     "date": "2026-11-27T11:55:40.854Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27T11:55:40.854Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -16083,72 +14527,6 @@
   },
   {
     "date": "2026-12-04T11:41:33.389Z",
-    "site": "NYC 311",
-    "pages": 8,
-    "crawlComplete": true,
-    "viewports": [
-      "desktop",
-      "mobile"
-    ],
-    "settled": true,
-    "excludedEmbeds": [
-      "YouTube"
-    ],
-    "rules": [
-      {
-        "id": "input-button-name",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "aria-required-children",
-        "impact": "critical",
-        "count": 1
-      },
-      {
-        "id": "aria-required-parent",
-        "impact": "critical",
-        "count": 8
-      },
-      {
-        "id": "listitem",
-        "impact": "serious",
-        "count": 3
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "count": 2
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "count": 27
-      },
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "count": 6
-      },
-      {
-        "id": "select-name",
-        "impact": "critical",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04T11:41:33.389Z",
     "site": "Accessibility Scanner",
     "pages": 5,
     "crawlComplete": true,
@@ -16192,6 +14570,72 @@
       {
         "id": "list",
         "impact": "serious",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08T18:40:40.304Z",
+    "site": "NYC 311",
+    "pages": 100,
+    "crawlComplete": true,
+    "viewports": [
+      "desktop",
+      "mobile"
+    ],
+    "settled": true,
+    "excludedEmbeds": [
+      "YouTube"
+    ],
+    "rules": [
+      {
+        "id": "input-button-name",
+        "impact": "critical",
+        "count": 100
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "count": 2
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 99
+      },
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "count": 1
+      },
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "count": 8
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "count": 3
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "count": 100
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "count": 58
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "count": 6
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
         "count": 1
       }
     ]
